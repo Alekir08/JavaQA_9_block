@@ -6,4 +6,4 @@ public class Post {
     public String passport;
     public boolean subscription;
     public FormDate birthday;
-    }
+}
